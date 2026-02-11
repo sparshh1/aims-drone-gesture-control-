@@ -57,9 +57,9 @@ pip install -r requirements.txt
 4. Grant camera permissions
    - macOS: System Settings → Privacy & Security → Camera → Enable for Terminal
 
-## 🚀 Quick Start
+##  Quick Start
 
-### 1️⃣ Collect Training Data
+### 1️. Collect Training Data
 
 ```bash
 python collect_data.py
@@ -69,7 +69,7 @@ python collect_data.py
 - Press 'c' to capture images (capture 50-100 per gesture)
 - Press 'n' to move to next gesture
 
-### 2️⃣ Train the Model
+### 2. Train the Model
 
 ```bash
 python "TRAIN MODEL.py"
@@ -79,7 +79,7 @@ python "TRAIN MODEL.py"
 - Trains neural network (50 epochs)
 - Saves `drone_model.h5` and `classes.npy`
 
-### 3️⃣ Run the Controller
+### 3. Run the Controller
 
 ```bash
 streamlit run app.py
@@ -100,7 +100,7 @@ streamlit run app.py
 
 ### Playing Back Sequences
 
-1. Click ▶️ PLAY to execute saved sequence
+1. Click PLAY to execute saved sequence
 2. Adjust "Playback Speed" slider for timing
 3. Watch orange "PLAYBACK" indicator on video
 
@@ -139,7 +139,7 @@ Dense(num_classes, softmax)  # Output probabilities
 - Only executes if confidence > 85% (adjustable)
 - "Dead" class for no-gesture state
 
-## 📊 Project Structure
+##  Project Structure
 
 ```
 gesture-drone-controller/
@@ -161,7 +161,7 @@ gesture-drone-controller/
 ```
 
 
-## 🔧 Configuration
+##  Configuration
 
 ### Adjust Confidence Threshold
 ```python
@@ -174,7 +174,7 @@ gesture_buffer = []
 if len(gesture_buffer) >= 5 and all(g == gesture_name for g in gesture_buffer):
 ```
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Camera Not Found
 - Check camera permissions in System Settings
@@ -191,16 +191,16 @@ if len(gesture_buffer) >= 5 and all(g == gesture_name for g in gesture_buffer):
 
 ### Playback Not Working
 - Ensure sequence was recorded (check sidebar status)
-- Verify "🎥 Camera Active" checkbox is enabled
+- Verify " Camera Active" checkbox is enabled
 - Increase playback speed slider
 
-## 📚 Research & References
+##  Research & References
 
 - [MediaPipe Hands](https://google.github.io/mediapipe/solutions/hands.html) - Google's hand tracking solution
 - [DJI Tello SDK](https://dl-cdn.ryzerobotics.com/downloads/Tello/Tello%20SDK%202.0%20User%20Guide.pdf) - Drone communication protocol
 - [TensorFlow Keras](https://www.tensorflow.org/guide/keras) - Deep learning framework
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions welcome! Please:
 
